@@ -1,6 +1,6 @@
 # Welkom bij de wiki over de squad page!
 
-**Website link: **https://kaankalmi.github.io/Squad-page/ 
+**Website link:** https://kaankalmi.github.io/Squad-page/ 
 
 ## Menu:
 
